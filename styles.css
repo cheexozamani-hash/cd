@@ -1,0 +1,151 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+   background: linear-gradient(120deg, #e0e7ff 0%, #f7fafc 100%);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  padding-right: 0%;
+}
+
+
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 1em;
+  text-align: center;
+}
+.logo-container {
+  display: inline-block;
+  margin-right: 1100px;
+}
+.logo-text {
+  font-size: 2em;
+  font-weight: bold;
+  color: #fff;
+  margin-right: 0.1em;
+  letter-spacing: 2px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  vertical-align: auto;
+}
+.trademark {
+  font-size: 0.5em;
+  vertical-align: sub;
+  color: #ccc;
+  margin: 0;
+}
+
+main {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: row;
+  gap: 2em; /* Reduced gap */
+  justify-content: center;
+  background-image: url(image/paper-style-dynamic-lines-background/3d-render-network-communications-design-background-with-shallow-depth-field.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding:20px; /* Add padding for spacing */
+  box-sizing: border-box;
+  border: 1px solid #eee;
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+}
+section {
+  background-color: #f7f7f7;
+  padding: 1em;
+  border-radius: 8px;
+  flex: 1.5;  /* Allow sections to grow equally */
+   margin: 0 0.5em;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-top: 100px;
+  padding-top: 3em;
+}
+
+nav ul li {
+  display: inline;
+  margin-right: 10em; /* Changed from 150px to 2em */
+  margin-inline-start: 0;
+  margin-left: 5em;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2em;
+} 
+nav ul li a:hover {
+  text-decoration: underline;
+  color: lightgray;
+
+}
+footer{
+  padding-bottom: 3em;
+  background-color: #333;
+  display: flex;
+  text-align: center;
+}
+.about{
+    color:mint rgba(8, 233, 8, 0.815);
+    font-size: x-large;
+    background-color: #75a3a3;
+    height: auto;
+    padding-top: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    text-align: justify;
+    text-justify: inter-word;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    font-weight: 500;
+    font-style: normal;
+    text-transform: none;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    overflow: scroll;   /* or any height you prefer */
+
+}
+.bold{
+    color:lavender;
+    font-family: cursive;
+}
+.a_email:link{
+   color: blueviolet;
+   background-color: transparent;
+   text-decoration: none;
+}
+.a_email:hover{
+    color: blue;
+    background-color: transparent;
+    text-decoration: underline;
+}
+.a_IG:link{
+     color: blueviolet;
+   background-color: transparent;
+   text-decoration: none;
+}
+.a_IG:hover{
+     color: blue;
+    background-color: transparent;
+    text-decoration: underline;
+}
+.bold_chat{
+    color: blue;
+}
+<!--contact section-->
+.contact h1{
+    color: white;
+    text-align: center;
+    font-size: xx-large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin-top: 20px;
+}
